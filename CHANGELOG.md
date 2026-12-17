@@ -1,3 +1,10 @@
+## [5.4.6](https://github.com/bigcommerce/paper/compare/v5.4.5...v5.4.6) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump @bigcommerce/stencil-paper-handlebars to 6.6.6 ([#440](https://github.com/bigcommerce/paper/issues/440)) ([b6a2e80](https://github.com/bigcommerce/paper/commit/b6a2e80b59a34d918768c72e3b3bda4a6a52a4c3))
+
 ## [5.4.5](https://github.com/bigcommerce/paper/compare/v5.4.4...v5.4.5) (2026-08-18)
 
 
